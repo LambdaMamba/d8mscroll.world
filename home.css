@@ -113,7 +113,7 @@ section h2 { font-size: clamp(1.9rem, 4.4vw, 3rem); line-height: 1.12; margin: 0
 .intro p { color: #cfd9f5; }
 .mailio-says { display: flex; gap: 14px; align-items: center; margin-top: 30px; padding: 14px 18px; border-radius: 18px;
   background: #ffffff0d; border: 1px solid #ffffff18; font-size: .95rem; }
-.mailio-says img { width: 64px; flex: none; animation: bob 3s ease-in-out infinite; }
+.mailio-says img { width: 72px; height: auto; flex: none; animation: bob 3s ease-in-out infinite; }
 .mailio-says b { display: block; color: var(--wing); }
 
 .phone-wrap { justify-self: center; text-align: center; }
@@ -129,6 +129,20 @@ section h2 { font-size: clamp(1.9rem, 4.4vw, 3rem); line-height: 1.12; margin: 0
 .dots { display: flex; justify-content: center; gap: 8px; padding: 0; margin: 22px 0 0; list-style: none; }
 .dots li { width: 8px; height: 8px; border-radius: 4px; background: #ffffff33; transition: width .4s, background .4s; }
 .dots li.on { width: 26px; background: var(--wing); }
+
+/* ── Two ways to play ── */
+.modes { max-width: 1120px; margin: 0 auto; padding: 40px 28px 110px; text-align: center; }
+.mode-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; text-align: left; }
+.mode { display: flex; gap: 22px; align-items: flex-start; padding: 30px 28px; border-radius: 26px; border: 1px solid #ffffff18; }
+.mode img { width: 120px; height: auto; flex: none; filter: drop-shadow(0 10px 16px #0006); }
+.mode .kicker { margin: 0; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; color: var(--wing); }
+.mode h3 { margin: 4px 0 10px; font-size: 1.55rem; line-height: 1.2; }
+.mode p { margin: 0; color: #c7d2f0; font-size: 1rem; }
+.mode.casual { background: linear-gradient(160deg, #1b3170, #0f1d4a); }
+.mode.story { background: linear-gradient(160deg, #3a1f2e, #1a1030 60%, #0f1d4a); border-color: #ffb08a33; }
+.mode.story .kicker { color: #ffb08a; }
+.mode.casual img { animation: bob 3.4s ease-in-out infinite; }
+.mode.story img { animation: bob 3.4s 1.2s ease-in-out infinite; }
 
 /* ── Era belt ── */
 .eras { padding: 90px 0 110px; text-align: center; background: linear-gradient(var(--midnight), #0d1a42 50%, var(--midnight)); }
@@ -195,7 +209,8 @@ section h2 { font-size: clamp(1.9rem, 4.4vw, 3rem); line-height: 1.12; margin: 0
 @media (max-width: 860px) {
   .intro { grid-template-columns: 1fr; padding: 90px 22px; gap: 50px; text-align: center; }
   .mailio-says { text-align: left; }
-  .cards { grid-template-columns: 1fr; }
+  .cards, .mode-cards { grid-template-columns: 1fr; }
+  .mode { flex-direction: column; align-items: center; text-align: center; }
   .bar-links { display: none; }
   .bar { justify-content: space-between; }
   @keyframes arrive {
