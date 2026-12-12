@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>D∞mScroll™ · What if History had Social Media?</title>
+<meta name="description" content="D∞mScroll: what if History had Social Media? Scroll back through history in a social feed and catch the scam before the feed falls for it. Free on iPhone and Android.">
+<meta name="theme-color" content="#0a1430">
+<meta property="og:title" content="D∞mScroll™">
+<meta property="og:description" content="What if History had Social Media? Scroll back through history and catch the scam before the feed falls for it.">
+<meta property="og:image" content="https://d8mscroll.world/img/og.jpg">
+<meta property="og:url" content="https://d8mscroll.world/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="bar-icon" href="#top" aria-label="D∞mScroll"><img src="img/icon.png" alt="" width="36" height="36"></a>
+  <nav class="bar-links">
+    <a href="#eras"><span class="en">Eras</span><span class="ja">時代</span></a>
+    <a href="#play"><span class="en">How to play</span><span class="ja">遊び方</span></a>
+    <a href="support.html"><span class="en">Support</span><span class="ja">サポート</span></a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="en">EN</button><button data-lang="ja">日本語</button>
+  </div>
+</header>
+
+<!-- ── Hero: the logo, Mailio flying in, the ∞ dial turning behind ── -->
+<section class="hero" id="top">
+  <canvas id="digits" aria-hidden="true"></canvas>
+  <div class="dial" aria-hidden="true">
+    <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="ring r4"></div>
+    <div class="ticks"></div>
+  </div>
+  <div class="hero-in">
+    <h1 class="logo"><img src="img/logo.svg" alt="D∞mScroll™" width="1020" height="266"></h1>
+    <!-- 1.0 (Lena): the main motto. -->
+    <p class="motto"><span class="en">What if History had Social Media?</span><span class="ja"><span class="nb">もしも歴史に</span><span class="nb">SNSがあったら？</span></span></p>
+    <p class="tag">
+      <span class="en">Scroll back through history. Catch the scam before the feed falls for it.</span>
+      <span class="ja"><span class="nb">歴史をさかのぼってスクロールし、</span><span class="nb">フィードがだまされる前に詐欺を見抜け。</span></span>
+    </p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6843213077" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm3 15.5h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span><small><span class="en">Download on the</span><span class="ja">ダウンロード</span></small><b>App Store</b></span>
+      </a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=world.malmons.doomscroll" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span><small><span class="en">Get it on</span><span class="ja">今すぐ入手</span></small><b>Google Play</b></span>
+      </a>
+    </div>
+    <p class="free"><span class="en">Free to play · English and Japanese</span><span class="ja">基本プレイ無料 · 日本語・英語対応</span></p>
+  </div>
+  <div class="flyer" aria-hidden="true">
+    <div class="bob"><div class="flap">
+      <img src="img/fly-1.svg" alt=""><img src="img/fly-2.svg" alt=""><img src="img/fly-3.svg" alt=""><img src="img/fly-4.svg" alt="">
+    </div></div>
+  </div>
+  <a class="down" href="#intro" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ── What it is ── -->
+<section class="intro" id="intro">
+  <div class="intro-text reveal">
+    <h2><span class="en">Everyone's posting.<br>Someone's lying.</span><span class="ja">みんな投稿している。<br>誰かが嘘をついている。</span></h2>
+    <p class="en">D∞mScroll is a detective game played in a social feed. Every era has its own feed, its own people and its own scams, from the walls of Pompeii to the timeline in Cheltenham. Read closely, check the details, and report what's false before it spreads.</p>
+    <p class="ja">D∞mScroll は、SNSのフィードで遊ぶ探偵ゲーム。ポンペイの壁の落書きから現代のタイムラインまで、時代ごとに独自のフィード、人々、そして詐欺があります。細部をよく読み、嘘が広まる前に通報しよう。</p>
+    <p class="mailio-says">
+      <img src="img/mailio-modern.png" alt="" width="64" height="64">
+      <span><b><span class="en">Mailio</span><span class="ja">メイリオ</span></b>
+        <span class="en">“Hello! I am Mailio. I carry messages, mostly between centuries.”</span>
+        <span class="ja">「こんにちは！ ぼくはメイリオ。メッセージを運んでいるんだ。たいていは、世紀から世紀へね。」</span>
+      </span>
+    </p>
+  </div>
+  <div class="phone-wrap reveal">
+    <div class="phone" aria-label="Screens from the game">
+      <div class="screen">
+        <img class="shot on" src="img/feed-rome.jpg" alt="The Pompeii feed, AD 79" data-cap="rome">
+        <img class="shot" src="img/feed-soho.jpg" alt="The Soho feed, 1854" data-cap="soho" loading="lazy">
+        <img class="shot" src="img/feed-y2k.jpg" alt="The Dubuque feed, 2000" data-cap="y2k" loading="lazy">
+        <img class="shot" src="img/feed-2026.jpg" alt="The Cheltenham feed, 2026" data-cap="2026" loading="lazy">
+      </div>
+    </div>
+    <ol class="dots" aria-hidden="true"><li class="on"></li><li></li><li></li><li></li></ol>
+  </div>
+</section>
+
+<!-- ── The eras, sliding past ── -->
+<section class="eras" id="eras">
+  <h2 class="reveal"><span class="en">Every era has a feed</span><span class="ja">どの時代にもフィードがある</span></h2>
+  <p class="sub reveal"><span class="en">Each in its own look, its own type, its own Mailio.</span><span class="ja">時代ごとに見た目も書体も、メイリオの姿も変わります。</span></p>
+  <div class="track" aria-label="Eras">
+    <div class="belt">
+      <!-- filled twice by home.js so the belt loops seamlessly -->
+      <article class="era egypt"><img src="img/mailio-egypt.png" alt=""><h3>Ancient Egypt</h3><p>Thebes · 1158 BC</p></article>
+      <article class="era rome"><img src="img/mailio-rome.png" alt=""><h3>Ancient Rome</h3><p>Pompeii · AD 79</p></article>
+      <article class="era medieval"><img src="img/mailio-medieval.png" alt=""><h3>Medieval Europe</h3><p>Messina · 1347</p></article>
+      <article class="era sengoku"><img src="img/mailio-sengoku.png" alt=""><h3>Sengoku Japan</h3><p>Anotsu · 1498</p></article>
+      <article class="era victorian"><img src="img/mailio-victorian.png" alt=""><h3>Victorian London</h3><p>Soho · 1854</p></article>
+      <article class="era y2k"><img src="img/mailio-y2k.png" alt=""><h3>Y2K</h3><p>Dubuque · 2000</p></article>
+      <article class="era y2017"><img src="img/mailio-y2017.png" alt=""><h3>2017</h3><p>Leeds · 2017</p></article>
+      <article class="era modern"><img src="img/mailio-modern.png" alt=""><h3>Present Day</h3><p>Cheltenham · 2026</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ── How to play ── -->
+<section class="play" id="play">
+  <h2 class="reveal"><span class="en">How it plays</span><span class="ja">遊び方</span></h2>
+  <div class="cards">
+    <div class="card reveal">
+      <div class="num">01</div>
+      <h3><span class="en">Scroll</span><span class="ja">スクロール</span></h3>
+      <p class="en">Read the feed like any other: posts, pictures, videos, replies. Everyone is somebody, and everybody has an opinion.</p>
+      <p class="ja">投稿、画像、動画、返信。いつものようにフィードを読もう。誰もが誰かで、誰もが一言もっている。</p>
+    </div>
+    <div class="card reveal">
+      <div class="num">02</div>
+      <h3><span class="en">Spot it</span><span class="ja">見抜く</span></h3>
+      <p class="en">A date that can't be right. A handle that's one letter off. A cure too good to be true. Report the fakes and earn the feed's trust.</p>
+      <p class="ja">ありえない日付。一文字違いのアカウント名。うますぎる話。偽物を通報して、フィードの信頼を勝ち取ろう。</p>
+    </div>
+    <div class="card reveal">
+      <div class="num">03</div>
+      <h3><span class="en">Follow the story</span><span class="ja">物語を追う</span></h3>
+      <p class="en">Casual mode is free: no missions, no clock, just scroll. Story mode follows the timeline, with Mailio by your side.</p>
+      <p class="ja">カジュアルモードは無料。ミッションも時間制限もなく、ただスクロール。ストーリーモードではメイリオと一緒にタイムラインを追います。</p>
+    </div>
+  </div>
+  <div class="menu-shot reveal">
+    <img src="img/menu.jpg" alt="The D∞mScroll menu" loading="lazy">
+    <img src="img/eras.jpg" alt="Choosing an era in Casual mode" loading="lazy">
+  </div>
+</section>
+
+<!-- ── Get it ── -->
+<section class="get">
+  <div class="get-in reveal">
+    <img class="get-icon" src="img/icon.png" alt="" width="120" height="120">
+    <h2><span class="en">Start scrolling</span><span class="ja">スクロールを始めよう</span></h2>
+    <p><span class="en">Free to play, with occasional ads. Any purchase removes them.</span><span class="ja">基本プレイ無料（広告あり）。いずれかを購入すると広告は表示されません。</span></p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6843213077" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm3 15.5h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span><small><span class="en">Download on the</span><span class="ja">ダウンロード</span></small><b>App Store</b></span>
+      </a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=world.malmons.doomscroll" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span><small><span class="en">Get it on</span><span class="ja">今すぐ入手</span></small><b>Google Play</b></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <p class="human"><span class="en">Made by a human.</span><span class="ja">人の手で作りました。</span></p>
+  <nav>
+    <a href="support.html"><span class="en">Support</span><span class="ja">サポート</span></a>
+    <a href="privacy.html"><span class="en">Privacy</span><span class="ja">プライバシー</span></a>
+    <a href="mailto:contact@malmons.world">contact@malmons.world</a>
+  </nav>
+  <p class="legal">© 2026 Lena Yu. D∞mScroll™ is a trademark of Malmons World Ltd.<br>
+    <span class="en">App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</span><span class="ja">App Store は Apple Inc. のサービスマークです。Google Play は Google LLC の商標です。</span></p>
+</footer>
+
+<script src="home.js"></script>
+</body>
+</html>
