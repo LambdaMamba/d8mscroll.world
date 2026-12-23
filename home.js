@@ -5,6 +5,7 @@
 
   // ── English / Japanese: remembered, and Japanese by default on a Japanese browser.
   const setLang = (l) => {
+    if (root.lang !== l) document.querySelectorAll('.trailer-frame iframe').forEach((f) => f.remove()); // stop the other language's trailer
     root.lang = l;
     document.querySelectorAll('.langs button').forEach((b) => b.classList.toggle('on', b.dataset.lang === l));
     try { localStorage.setItem('lang', l); } catch (e) {}
@@ -13,6 +14,19 @@
   try { saved = localStorage.getItem('lang'); } catch (e) {}
   setLang(saved || ((navigator.language || '').toLowerCase().startsWith('ja') ? 'ja' : 'en'));
   document.querySelectorAll('.langs button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+  // ── Trailer: the picture is swapped for YouTube's player on click, so nothing loads from YouTube before that.
+  document.querySelectorAll('.play-trailer').forEach((a) => a.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return; // open on YouTube in a new tab as usual
+    e.preventDefault();
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0&playsinline=1&hl=${root.lang}`;
+    f.title = a.getAttribute('aria-label');
+    f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    f.referrerPolicy = 'strict-origin-when-cross-origin'; // YouTube refuses to play without it
+    a.parentNode.append(f);
+    f.focus();
+  }));
 
   // ── The bar turns solid once the page scrolls.
   const bar = document.querySelector('.bar');

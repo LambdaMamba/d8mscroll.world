@@ -109,6 +109,19 @@ html[lang="en"] .ja, html[lang="ja"] .en { display: none !important; }
 
 /* ── Intro + phone ── */
 section h2 { font-size: clamp(1.9rem, 4.4vw, 3rem); line-height: 1.12; margin: 0 0 18px; letter-spacing: .01em; }
+/* ── Trailer ── */
+.trailer { padding: 110px 24px 40px; text-align: center; scroll-margin-top: 40px; }
+.trailer > div { max-width: 1040px; margin: 0 auto; }
+.trailer-frame { position: relative; aspect-ratio: 16 / 9; margin: 8px 0 34px; border-radius: 18px; overflow: hidden; background: #000; border: 1px solid #9bbdf940; box-shadow: 0 30px 90px #000a, 0 0 80px #9bbdf926; }
+.trailer-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.play-trailer { position: absolute; inset: 0; display: block; }
+.play-trailer img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s cubic-bezier(.2, .8, .2, 1); }
+.play-trailer:hover img { transform: scale(1.03); }
+.play-trailer:focus-visible { outline: 3px solid var(--wing); outline-offset: -3px; }
+.play-btn { position: absolute; left: 50%; top: 50%; width: 92px; height: 92px; transform: translate(-50%, -50%); display: grid; place-items: center; border-radius: 50%; background: #0a1430cc; border: 2px solid var(--wing); color: #fff; transition: background .25s, box-shadow .25s; }
+.play-trailer:hover .play-btn { background: #14245a; box-shadow: 0 0 50px #9bbdf980; }
+.play-btn svg { width: 44px; height: 44px; }
+
 .intro { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; align-items: center; max-width: 1120px; margin: 0 auto; padding: 120px 28px; }
 .intro p { color: #cfd9f5; }
 .mailio-says { display: flex; gap: 14px; align-items: center; margin-top: 30px; padding: 14px 18px; border-radius: 18px;
@@ -224,4 +237,10 @@ section h2 { font-size: clamp(1.9rem, 4.4vw, 3rem); line-height: 1.12; margin: 0
   .flap img:first-child { opacity: 1; }
   .flyer { transform: translate(min(440px, 46vw), -40vh); }
   .reveal { opacity: 1; transform: none; }
+}
+@media (max-width: 600px) {
+  .trailer { padding: 80px 16px 20px; }
+  .trailer-frame { border-radius: 12px; }
+  .play-btn { width: 66px; height: 66px; }
+  .play-btn svg { width: 32px; height: 32px; }
 }
